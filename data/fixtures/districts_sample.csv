@@ -1,0 +1,4 @@
+country_code,city_name,name,bbox_min_lat,bbox_min_lng,bbox_max_lat,bbox_max_lng,density_class
+DE,Berlin,Mitte,52.515,13.375,52.535,13.415,center
+DE,Berlin,Kreuzberg,52.490,13.370,52.510,13.420,dense
+DE,Berlin,Charlottenburg,52.505,13.280,52.530,13.330,mixed

@@ -1,0 +1,122 @@
+[
+  {
+    "place_id": "berlin_bites_001",
+    "name": "Berlin Bites",
+    "types": ["restaurant"],
+    "lat": 52.5205,
+    "lng": 13.4049,
+    "address": "Mitte, Berlin",
+    "rating": 4.6,
+    "user_ratings_total": 412,
+    "website": "file:///Users/semihtekay/Downloads/untitled%20folder%202/data/fixtures/websites/berlin_bites.html",
+    "phone": "+49 30 123456"
+  },
+  {
+    "place_id": "spree_cafe_002",
+    "name": "Spree Cafe",
+    "types": ["cafe"],
+    "lat": 52.5142,
+    "lng": 13.3897,
+    "address": "Mitte, Berlin",
+    "rating": 4.3,
+    "user_ratings_total": 198,
+    "website": "file:///Users/semihtekay/Downloads/untitled%20folder%202/data/fixtures/websites/spree_cafe.html",
+    "phone": "+49 30 111222"
+  },
+  {
+    "place_id": "mitte_museum_003",
+    "name": "Mitte Museum",
+    "types": ["entertainment"],
+    "lat": 52.5245,
+    "lng": 13.3976,
+    "address": "Mitte, Berlin",
+    "rating": 4.7,
+    "user_ratings_total": 1240,
+    "website": "file:///Users/semihtekay/Downloads/untitled%20folder%202/data/fixtures/websites/mitte_museum.html",
+    "phone": "+49 30 333444"
+  },
+  {
+    "place_id": "kreuzberg_bar_004",
+    "name": "Kreuzberg Bar",
+    "types": ["bar", "entertainment"],
+    "lat": 52.5006,
+    "lng": 13.4040,
+    "address": "Kreuzberg, Berlin",
+    "rating": 4.1,
+    "user_ratings_total": 289,
+    "website": "file:///Users/semihtekay/Downloads/untitled%20folder%202/data/fixtures/websites/kreuzberg_bar.html",
+    "phone": "+49 30 555666"
+  },
+  {
+    "place_id": "charlottenburg_bakery_005",
+    "name": "Charlottenburg Bakery",
+    "types": ["bakery", "cafe"],
+    "lat": 52.5172,
+    "lng": 13.3084,
+    "address": "Charlottenburg, Berlin",
+    "rating": 4.8,
+    "user_ratings_total": 96,
+    "website": "file:///Users/semihtekay/Downloads/untitled%20folder%202/data/fixtures/websites/charlottenburg_bakery.html",
+    "phone": "+49 30 777888"
+  },
+  {
+    "place_id": "river_sushi_006",
+    "name": "River Sushi",
+    "types": ["restaurant"],
+    "lat": 52.5184,
+    "lng": 13.3112,
+    "address": "Charlottenburg, Berlin",
+    "rating": 4.4,
+    "user_ratings_total": 522,
+    "website": "file:///Users/semihtekay/Downloads/untitled%20folder%202/data/fixtures/websites/river_sushi.html",
+    "phone": "+49 30 999000"
+  },
+  {
+    "place_id": "techno_club_007",
+    "name": "Techno Club",
+    "types": ["entertainment", "bar"],
+    "lat": 52.5087,
+    "lng": 13.4055,
+    "address": "Kreuzberg, Berlin",
+    "rating": 4.5,
+    "user_ratings_total": 2100,
+    "website": "file:///Users/semihtekay/Downloads/untitled%20folder%202/data/fixtures/websites/techno_club.html",
+    "phone": "+49 30 222111"
+  },
+  {
+    "place_id": "coffee_lab_008",
+    "name": "Coffee Lab",
+    "types": ["cafe"],
+    "lat": 52.5281,
+    "lng": 13.4011,
+    "address": "Mitte, Berlin",
+    "rating": 4.2,
+    "user_ratings_total": 88,
+    "website": "file:///Users/semihtekay/Downloads/untitled%20folder%202/data/fixtures/websites/coffee_lab.html",
+    "phone": "+49 30 333222"
+  },
+  {
+    "place_id": "vegan_corner_009",
+    "name": "Vegan Corner",
+    "types": ["restaurant", "cafe"],
+    "lat": 52.5031,
+    "lng": 13.4022,
+    "address": "Kreuzberg, Berlin",
+    "rating": 4.9,
+    "user_ratings_total": 712,
+    "website": "file:///Users/semihtekay/Downloads/untitled%20folder%202/data/fixtures/websites/vegan_corner.html",
+    "phone": "+49 30 818181"
+  },
+  {
+    "place_id": "city_fitness_010",
+    "name": "City Fitness",
+    "types": ["entertainment"],
+    "lat": 52.5122,
+    "lng": 13.3883,
+    "address": "Mitte, Berlin",
+    "rating": 4.0,
+    "user_ratings_total": 55,
+    "website": "file:///Users/semihtekay/Downloads/untitled%20folder%202/data/fixtures/websites/city_fitness.html",
+    "phone": "+49 30 454545"
+  }
+]

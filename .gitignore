@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local data / DB / logs
+data/aies.db
+data/aies.db-shm
+data/aies.db-wal
+data/geoboundaries/
+*.log
+
+# Keep fixtures in repo
+!data/fixtures/
+!data/fixtures/**

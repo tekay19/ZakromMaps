@@ -1,0 +1,2 @@
+country_code,adm1_geojson,adm2_geojson,adm1_name_property,adm2_name_property,default_density
+DEU,data/geoboundaries/DEU_ADM1.geojson,data/geoboundaries/DEU_ADM2.geojson,shapeName,shapeName,mixed
